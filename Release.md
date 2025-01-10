@@ -1,4 +1,4 @@
-* Create Release Branch in Fork
+* Create Release Branch in Fork [ng1x/release-1x.x.x(-XX.X)]
 * Update Documentation: run `.\build.ps1 --target=doc`
 * Update Version: run `.\build.ps1 --target=release --nopublish --prerelease`
 * Merge Release Branch
